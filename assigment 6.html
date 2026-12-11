@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shopping Product Cards</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+   
+    <div class="text-center mb-5">
+      <h1 class="fw-bold">Our Products</h1>
+      <p class="text-muted fs-5 mb-0">Choose Your Favourite Products</p>
+    </div>
+
+    
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+      
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+                 class="card-img-top object-fit-cover"
+                 alt="Wireless Headphones">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-baseline mb-2">
+              <h5 class="card-title mb-0">Wireless Headphones</h5>
+              <span class="fw-bold text-primary fs-5">$129</span>
+            </div>
+            <p class="card-text text-muted small">
+              Active noise-cancelling over-ear headphones with 30-hour battery life and plush memory foam cushions.
+            </p>
+
+            
+            <div class="mb-3">
+              <label for="headphonesColor" class="form-label small fw-semibold">Color</label>
+              <select id="headphonesColor" class="form-select form-select-sm">
+                <option value="Black" selected>Black</option>
+                <option value="White">White</option>
+                <option value="Blue">Blue</option>
+              </select>
+            </div>
+
+   
+            <div class="mb-3 mt-auto">
+              <label for="headphonesQty" class="form-label small fw-semibold">Quantity</label>
+              <input type="number" id="headphonesQty" class="form-control form-control-sm" value="1" min="1" max="20">
+            </div>
+
+            <button type="button" class="btn btn-primary w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+                 class="card-img-top object-fit-cover"
+                 alt="Smart Watch">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-baseline mb-2">
+              <h5 class="card-title mb-0">Smart Watch</h5>
+              <span class="fw-bold text-primary fs-5">$199</span>
+            </div>
+            <p class="card-text text-muted small">
+              Sleek fitness and health smartwatch featuring AMOLED display, heart-rate tracking, and water resistance.
+            </p>
+
+       
+            <div class="mb-3">
+              <span class="form-label d-block small fw-semibold mb-1">Color</span>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="watchColor" id="watchBlack" value="Black" checked>
+                <label class="form-check-label small" for="watchBlack">Black</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="watchColor" id="watchSilver" value="Silver">
+                <label class="form-check-label small" for="watchSilver">Silver</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="watchColor" id="watchGold" value="Gold">
+                <label class="form-check-label small" for="watchGold">Gold</label>
+              </div>
+            </div>
+
+            
+            <div class="mb-3 mt-auto">
+              <label for="watchQty" class="form-label small fw-semibold">Quantity</label>
+              <input type="number" id="watchQty" class="form-control form-control-sm" value="1" min="1" max="20">
+            </div>
+
+            <button type="button" class="btn btn-primary w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+                 class="card-img-top object-fit-cover"
+                 alt="Travel Backpack">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-baseline mb-2">
+              <h5 class="card-title mb-0">Travel Backpack</h5>
+              <span class="fw-bold text-primary fs-5">$89</span>
+            </div>
+            <p class="card-text text-muted small">
+              Weather-resistant commuter and travel pack with padded laptop sleeve, hidden pockets, and ergonomic straps.
+            </p>
+
+           
+            <div class="mb-3">
+              <label for="backpackSize" class="form-label small fw-semibold">Size</label>
+              <select id="backpackSize" class="form-select form-select-sm">
+                <option value="Small" selected>Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+              </select>
+            </div>
+
+           
+            <div class="mb-3 mt-auto">
+              <label for="backpackQty" class="form-label small fw-semibold">Quantity</label>
+              <input type="number" id="backpackQty" class="form-control form-control-sm" value="1" min="1" max="20">
+            </div>
+
+            <button type="button" class="btn btn-primary w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
