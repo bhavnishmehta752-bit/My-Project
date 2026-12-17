@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Fest - Responsive Layout</title>
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .navbar {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #38bdf8;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Welcome Section */
+    .welcome-section {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .welcome-section h1 {
+      font-size: 2.2rem;
+      color: #0f172a;
+      margin-bottom: 0.5rem;
+    }
+
+    .welcome-section p {
+      font-size: 1.1rem;
+      color: #475569;
+      margin-bottom: 1.5rem;
+    }
+
+  
+    .btn-primary {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background-color: #e2e8f0;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      padding: 0.6rem 1.2rem;
+      border-radius: 5px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: auto;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: #cbd5e1;
+    }
+
+    /* Desktop Layout (> 900px): 3 Columns */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .event-card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .event-card h2 {
+      font-size: 1.35rem;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+    }
+
+    .event-desc {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 0.75rem;
+    }
+
+    .event-date {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #2563eb;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Tablet Layout (600px to 900px): 2 Columns */
+    @media (max-width: 900px) {
+      .events-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .welcome-section h1 {
+        font-size: 1.85rem;
+      }
+    }
+
+    /* Mobile Layout (< 600px): 1 Column & Stacked Navigation */
+    @media (max-width: 599px) {
+      .site-header {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 0.75rem;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .container {
+        margin: 1rem auto;
+        padding: 0 1rem;
+      }
+
+      .welcome-section {
+        padding: 1.5rem 1rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .welcome-section h1 {
+        font-size: 1.5rem;
+      }
+
+      .welcome-section p {
+        font-size: 1rem;
+      }
+
+      .events-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with Fest Name and Navigation Menu -->
+  <header class="site-header">
+    <div class="logo">TECH FEST</div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+      <h1>Welcome to Tech Fest</h1>
+      <p>Join us for an exciting celebration of innovation, coding, and robotics.</p>
+      <a href="#register" class="btn-primary">Register Now</a>
+    </section>
+
+    <!-- Event Cards Section -->
+    <section id="events" class="events-grid">
+      <article class="event-card">
+        <h2>Event 1: Hackathon</h2>
+        <p class="event-desc">A 24-hour coding marathon to build innovative software solutions.</p>
+        <p class="event-date">Date: November 25, 2026</p>
+        <button class="btn-secondary">View Details</button>
+      </article>
+
+      <article class="event-card">
+        <h2>Event 2: RoboWars</h2>
+        <p class="event-desc">Design and battle custom-built robots in an arena showdown.</p>
+        <p class="event-date">Date: November 26, 2026</p>
+        <button class="btn-secondary">View Details</button>
+      </article>
+
+      <article class="event-card">
+        <h2>Event 3: AI Workshop</h2>
+        <p class="event-desc">Hands-on session exploring generative AI and machine learning models.</p>
+        <p class="event-date">Date: November 27, 2026</p>
+        <button class="btn-secondary">View Details</button>
+      </article>
+    </section>
+
+  </main>
+
+</body>
+</html>
